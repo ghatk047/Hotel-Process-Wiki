@@ -1,8 +1,8 @@
 # Hotel Process Wiki
 
 ## Overview
-Hierarchical hotel business process documentation for SAP consulting use cases.
-Reference implementation based on Marriott International (Oracle OPERA Cloud PMS).
+Hierarchical hotel business process documentation for process reference.
+Reference implementation based on Alpha Hotels International (Oracle OPERA Cloud PMS).
 
 ## Structure
 - **240 processes** across 10 L1 domains, 22 L2 groups
@@ -23,9 +23,9 @@ Reference implementation based on Marriott International (Oracle OPERA Cloud PMS
 | IT | Technology & Systems | 2 | 16 |
 | SC | Safety, Security & Compliance | 2 | 16 |
 
-## Key Systems (Marriott Reference)
-- PMS: Oracle OPERA Cloud | CRS: SynXis / MARSHA | RMS: IDeaS G3
-- POS: Oracle MICROS Simphony | CRM: Marriott Bonvoy / Salesforce
+## Key Systems (Alpha Reference)
+- PMS: Oracle OPERA Cloud | CRS: SynXis / Alpha CRS | RMS: IDeaS G3
+- POS: Oracle MICROS Simphony | CRM: Alpha Rewards / Salesforce
 - HKP: Knowcross HotSOS | SPA: Book4Time | ERP: SAP S/4HANA
 - HCM: Workday | Procurement: Birchstreet | Maintenance: IBM Maximo
 - Energy: Schneider EcoStruxure | Access: Assa Abloy VingCard | GRMS: Honeywell INNCOM
