@@ -1,10 +1,10 @@
 # Hotel Process Wiki
 
-A static, searchable wiki of hotel-industry business processes with process flow diagrams. It documents full-service hotel operations (housekeeping, front office, food & beverage, revenue management, sales and marketing, HR, facilities, finance, IT and security) as a four-level hierarchy, and shows the systems used at each step. The reference scenario is a Marriott-style hotel running Oracle OPERA Cloud.
+A static, searchable wiki of hotel-industry business processes with process flow diagrams. It documents full-service hotel operations (housekeeping, front office, food & beverage, revenue management, sales and marketing, HR, facilities, finance, IT and security) as a four-level hierarchy, and shows the systems used at each step. The reference scenario is an Alpha-style hotel running Oracle OPERA Cloud.
 
 Intended readers: SAP and business-process consultants, solution architects, hospitality analysts and students who want a structured reference model of hotel processes and the system landscape behind them.
 
-> **Disclaimer.** This content is an independently compiled reference model. It is illustrative, was generated with AI assistance (the site footer says "Built with Claude + Qwen2.5"), and is not an official or validated description of any hotel company's processes or systems. It is not affiliated with, endorsed by, or sponsored by Marriott International or any vendor named in the content. Company and product names are used only to describe a reference scenario.
+> **Disclaimer.** This content is an independently compiled reference model. It is illustrative, was generated with AI assistance (the site footer says "Built with Claude + Qwen2.5"), and is not an official or validated description of any hotel company's processes or systems. It is not affiliated with, endorsed by, or sponsored by Alpha Hotels International or any vendor named in the content. Company and product names are used only to describe a reference scenario.
 
 ## Live site
 
@@ -41,7 +41,7 @@ A process page has a breadcrumb, a "Complete" status badge, systems used, a PNG 
 
 The 10 EA diagrams are: EA-01 Hotel System Landscape, EA-02 Guest Journey Data Flow, EA-03 Revenue & Distribution Architecture, EA-04 F&B Operations Integration, EA-05 Property Operations Ecosystem, EA-06 Loyalty & CRM Architecture, EA-07 HR & Workforce Technology Stack, EA-08 Finance & Procurement Technology Stack, EA-09 IT & Digital Guest Experience Architecture, EA-10 Sales, MICE & Franchise Ecosystem.
 
-Reference systems named in `CLAUDE.md` (Marriott-style scenario): Oracle OPERA Cloud (PMS), SynXis / MARSHA (CRS), IDeaS G3 (RMS), Oracle MICROS Simphony (POS), Marriott Bonvoy / Salesforce (CRM), Knowcross HotSOS (housekeeping), Book4Time (spa), SAP S/4HANA (ERP), Workday (HCM), Birchstreet (procurement), IBM Maximo (maintenance), Schneider EcoStruxure (energy), Assa Abloy VingCard (access), Honeywell INNCOM (guest-room management).
+Reference systems named in `CLAUDE.md` (Alpha-style scenario): Oracle OPERA Cloud (PMS), SynXis / Alpha CRS (CRS), IDeaS G3 (RMS), Oracle MICROS Simphony (POS), Alpha Rewards / Salesforce (CRM), Knowcross HotSOS (housekeeping), Book4Time (spa), SAP S/4HANA (ERP), Workday (HCM), Birchstreet (procurement), IBM Maximo (maintenance), Schneider EcoStruxure (energy), Assa Abloy VingCard (access), Honeywell INNCOM (guest-room management).
 
 ### ID scheme and URL layout
 
